@@ -1,8 +1,7 @@
 Hello World. My name is
+# Varsha Kadyan.
 
-Varsha Kadyan.
-
-I torture data all the while thinking about it, analytically.
+### I torture data all the while thinking about it, analytically.
 
 I’m an aspiring data scientist. I’m looking forward to using data to aid humans and help companies grow ears and eyes.
 
